@@ -10,7 +10,21 @@ library replacement instructions.
 
 ## Downloads
 
-Third-party source archives and build records:
+### ABProgress v1.0.0 - Audio Core Sources
+
+Third-party sources and build information for the
+Windows 11 x64 release candidate.
+
+Supported audio file extensions:
+MP3, WAV, FLAC, OGG, AIFF and AIF.
+
+AAC and M4A are not supported by this release candidate.
+
+[Download Audio Core Sources](https://github.com/YUKULabLab/ABProgress-third-party-sources/releases/tag/v1.0.0-audio-core-review)
+
+### Previous Source Archives
+
+Earlier development and source review archives:
 
 [GitHub Releases](https://github.com/YUKULabLab/ABProgress-third-party-sources/releases)
 
@@ -37,11 +51,16 @@ in this repository.
 
 ## Release Status
 
-The source materials are being prepared and
-reviewed for Microsoft Store distribution.
+The audio core release candidate is being prepared
+for Microsoft Store distribution.
 
-The development verification records describe
-the completed tests and remaining limitations.
+Local application and external library loading
+tests have been performed.
+
+The verification records describe completed tests
+and remaining limitations. The exact original Qt
+wheel build configuration and Store-signed library
+replacement behavior remain unverified.
 
 ## 日本語
 
@@ -49,4 +68,17 @@ the completed tests and remaining limitations.
 第三者ソフトウェアのソースコード、ビルド情報、
 ライセンス関連文書および置き換え手順を提供します。
 
-ABProgress本体のソースコードは含まれていません.
+### 対応音声形式
+
+MP3 / WAV / FLAC / OGG / AIFF / AIF
+
+AACおよびM4Aには対応していません。
+
+### ソースコードの入手
+
+[ABProgress v1.0.0 対応ソース](https://github.com/YUKULabLab/ABProgress-third-party-sources/releases/tag/v1.0.0-audio-core-review)
+
+現在、Microsoft Storeでの配布に向けた
+準備および確認を進めています。
+
+ABProgress本体のソースコードは含まれていません。
