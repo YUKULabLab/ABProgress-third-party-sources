@@ -22,6 +22,9 @@ Notwithstanding any restriction elsewhere in these terms, you may modify LGPL-co
 
 Third-party sources and related information are provided through the project's source repository upon distribution:
 https://github.com/YUKULabLab/ABProgress-third-party-sources
+Library replacement instructions: https://github.com/YUKULabLab/ABProgress-third-party-sources/blob/main/LIBRARY_REPLACEMENT.md
+
+FFmpeg 9.1 is distributed under LGPL version 3 or later; its copyright belongs to its respective rights holders.
 
 ### 4. Reliability, support and legal rights
 
@@ -50,6 +53,9 @@ ABProgressにはQt/PySide6/Shiboken、FFmpegなど、それぞれのオープン
 
 配布時の第三者ソースおよび関連情報の提供先：
 https://github.com/YUKULabLab/ABProgress-third-party-sources
+ライブラリ置き換え手順：https://github.com/YUKULabLab/ABProgress-third-party-sources/blob/main/LIBRARY_REPLACEMENT.md
+
+FFmpeg 9.1はLGPLバージョン3以降で配布され、各権利者に著作権が帰属します。
 
 ### 4. 動作、サポートおよび法令上の権利
 
@@ -59,3 +65,4 @@ ABProgressは練習を補助するためのアプリです。重要なファイ�
 
 別途定めるプライバシーポリシー：
 https://github.com/YUKULabLab/ABProgress-third-party-sources/blob/main/PRIVACY.md
+
