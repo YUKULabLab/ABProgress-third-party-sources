@@ -51,16 +51,25 @@ in this repository.
 
 ## Release Status
 
-The audio core release candidate is being prepared
-for Microsoft Store distribution.
+ABProgress MSIX version 1.0.4.0 has passed
+Microsoft Store certification and has been
+released to a private test audience.
 
-Local application and external library loading
-tests have been performed.
+Verification completed on December 29, 2026:
 
-The verification records describe completed tests
-and remaining limitations. The exact original Qt
-wheel build configuration and Store-signed library
-replacement behavior remain unverified.
+- Microsoft Store-signed package installation
+- Normal application operation
+- External Qt, PySide6 and Shiboken6 library loading
+- External Qt platform plugin loading
+- External FFmpeg execution
+- Audio playback and export
+
+The exact original Qt wheel build configuration
+and complete native rebuilds of PySide6 and
+Shiboken6 remain unverified.
+
+These results do not constitute a guarantee of
+complete license compliance.
 
 ## 日本語
 
